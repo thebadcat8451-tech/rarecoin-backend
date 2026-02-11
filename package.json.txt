@@ -1,0 +1,13 @@
+{
+  "name": "rarecoin-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "stripe": "^14.0.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
